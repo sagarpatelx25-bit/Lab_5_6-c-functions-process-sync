@@ -1,0 +1,8 @@
+bin/
+*.o
+*.i
+*.s
+*.out
+*.tmp
+__pycache__/
+.DS_Store
